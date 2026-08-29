@@ -122,6 +122,11 @@ based on utilization thresholds.
 
 The Power BI dashboard provides an interactive summary of refinery capacity and utilization.
 
+## Power BI Dashboard
+
+![U.S. Refinery Capacity & Utilization Dashboard](refinery_dashboard.png)
+
+
 ### Key Dashboard Components
 
 #### KPI Cards
